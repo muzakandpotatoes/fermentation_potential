@@ -1,0 +1,364 @@
+table_no,category,food,footnote_refs,serving_oz,serving_g,glycemic_index,net_carbs_g,sugar_alcohol_g,fiber_g,fermentation_potential_g,symptom_risk,measured_gi,book_pages
+1,Beans and Legumes,Soy beans,,5.3,150,20,6,,6,11,Moderate,,158
+1,Beans and Legumes,"Peas, green",,5.3,150,22,9,,4,11,Moderate,,158
+1,Beans and Legumes,Romano beans,,5.3,150,46,18,,3,12,Moderate,,158
+1,Beans and Legumes,Mung bean,,5.3,150,31,17,,1,13,Moderate,,158
+1,Beans and Legumes,Baked beans,,5.3,150,48,15,,6,14,Moderate,,158
+1,Beans and Legumes,Butter beans,,5.3,150,28,20,,6,20,High,,158
+1,Beans and Legumes,"Split peas, yellow",,5.3,150,32,19,,12,25,High,,158
+1,Beans and Legumes,Lentils,,5.3,150,22,18,,12,26,High,,158
+1,Beans and Legumes,Chickpeas,,5.3,150,31,30,,6,27,High,,158
+1,Beans and Legumes,Brown beans,,5.3,150,38,25,,13,29,High,,158
+1,Beans and Legumes,Pinto beans,,5.3,150,39,26,,13,29,High,,158
+1,Beans and Legumes,Black beans,,5.3,150,30,23,,13,29,High,,158
+1,Beans and Legumes,Lima beans,,5.3,150,32,30,,9,29,High,,158
+1,Beans and Legumes,Blackeyed beans,,5.3,150,33,30,,10,30,High,,158
+1,Beans and Legumes,Kidney beans,,5.3,150,23,25,,11,31,High,,158
+1,Beans and Legumes,Navy beans,,5.3,150,30,30,,16,37,High,,158
+2,Soups,Miso Soup,*,8.8,250,50,2,,2,2,Low,,159
+2,Soups,Chicken Soup (no noodles),*,8.8,250,50,2,,1,2,Low,,159
+2,Soups,Tomato soup,,8.8,250,38,17,,2,13,Moderate,,159
+2,Soups,Black Bean soup,,8.8,250,64,27,,4,14,Moderate,,159
+2,Soups,Split Pea Soup,,8.8,250,60,27,,5,16,High,,159
+2,Soups,Minestrone Soup,,8.8,250,39,18,,6,17,High,,159
+2,Soups,Lentil Soup,,8.8,250,44,21,,12,24,High,,159
+3,Cookies and Crackers,Rice crackers,,1,28,91,22,,0,2,Low,,160
+3,Cookies and Crackers,Puffed rice cakes,,1,28,82,24,,0,5,Low,,160
+3,Cookies and Crackers,Water crackers,,1,28,78,20,,1,5,Low,,160
+3,Cookies and Crackers,Vanilla wafers,,1,28,77,20,,1,5,Low,,160
+3,Cookies and Crackers,Soda crackers (Saltines),,1,28,74,21,,1,6,Low,,160
+3,Cookies and Crackers,Breton wheat crackers,,1,28,67,16,,1,6,Low,,160
+3,Cookies and Crackers,Graham crackers,,1,28,71,20,,1,7,Low,,160
+3,Cookies and Crackers,Shortbread cookies,,1,28,64,18,,0,7,Low,,160
+3,Cookies and Crackers,Oatmeal cookies,,1,28,55,16,,1,8,Moderate,,160
+3,Cookies and Crackers,Stoned Wheat Thins,,1,28,67,19,,2,8,Moderate,,160
+3,Cookies and Crackers,"Rice cakes, (high-amylose rice)",,1,28,61,24,,1,11,Moderate,,160
+3,Cookies and Crackers,Rye crisp bread,,1,28,63,18,,6,13,Moderate,,160
+4,Breads,"Baguette, white, plain",,1.1,30,95,15,,1,1,Low,,161-162
+4,Breads,Middle Eastern flatbread,,1.1,30,97,16,,1,1,Low,,161-162
+4,Breads,"Rice bread, low-amylose rice",,1.1,30,72,12,,0,3,Low,,161-162
+4,Breads,"Wonder™, white bread",,1.1,30,80,15,,1,4,Low,,161-162
+4,Breads,Gluten-free white bread,,1.1,30,80,15,,1,4,Low,,161-162
+4,Breads,English Muffin™,,1.1,30,77,14,,1,4,Low,,161-162
+4,Breads,White flour bread,,1.1,30,70,14,,1,5,Low,,161-162
+4,Breads,White wheat flour bread,,1.1,30,73,15,,1,5,Low,,161-162
+4,Breads,Kaiser rolls,,1.1,30,73,16,,1,6,Low,,161-162
+4,Breads,Wholemeal flour bread,,1.1,30,73,14,,2,6,Low,,161-162
+4,Breads,Light rye bread,,1.1,30,68,14,,2,6,Low,,161-162
+4,Breads,"Rice bread, high-amylose rice",,1.1,30,61,12,,2,7,Low,,161-162
+4,Breads,Muesli bread,,1.1,30,54,12,,2,8,Moderate,,161-162
+4,Breads,Healthy Choice™ Whole Grain Bread,,1.1,30,62,14,,2,8,Moderate,,161-162
+4,Breads,Wheat flour flatbread,,1.1,30,66,16,,2,8,Moderate,,161-162
+4,Breads,"Pita bread, white",,1.1,30,57,17,,1,8,Moderate,,161-162
+4,Breads,100% Whole Grain™ bread,,1.1,30,51,13,,2,8,Moderate,,161-162
+4,Breads,Sourdough bread,,1.1,30,53,17,,1,9,Moderate,,161-162
+4,Breads,Healthy Choice™ Hearty 7 Grain Bread,,1.1,30,55,14,,2,9,Moderate,,161-162
+4,Breads,Whole meal barley flour bread,,1.1,30,70,20,,3,9,Moderate,,161-162
+4,Breads,Pumpernickel,,1.1,30,41,12,,2,9,Moderate,,161-162
+4,Breads,"Bagel, white",,2.5,70,72,35,,1,11,Moderate,,161-162
+4,Breads,Coarse wheat kernel bread,,1.1,30,52,20,,4,13,Moderate,,161-162
+4,Breads,Corn tortilla,,1.8,50,52,24,,2,13,Moderate,,161-162
+4,Breads,Coarse rye kernel bread,,1.1,30,41,12,,7,14,Moderate,,161-162
+4,Breads,Wheat tortilla,,1.8,50,30,26,,0,18,High,,161-162
+5,"Cakes, Pastry and Muffins","Corn muffin, low-amylose",,2,57,102,29,,2,1,Low,,163-164
+5,"Cakes, Pastry and Muffins","Scones, plain",,2,57,92,18,,0,2,Low,,163-164
+5,"Cakes, Pastry and Muffins","Pancakes, buckwheat, gluten-free,",,2,57,102,16,,5,5,Low,,163-164
+5,"Cakes, Pastry and Muffins",Waffles,,2,57,76,21,,1,6,Low,,163-164
+5,"Cakes, Pastry and Muffins",Doughnut,,2,57,76,28,,1,8,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Crumpet,,2,57,69,22,,1,8,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Croissant,,2,57,67,26,,2,10,Moderate,,163-164
+5,"Cakes, Pastry and Muffins","Apple muffin, made without sugar",,2,57,48,18,,1,10,Moderate,,163-164
+5,"Cakes, Pastry and Muffins","Cupcake, strawberry-iced",,2,57,73,39,,0,11,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Pastry,,2,57,59,26,,1,12,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Angel food cake,,2,57,67,33,,1,12,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Bran muffin,,2,57,60,24,,3,12,Moderate,,163-164
+5,"Cakes, Pastry and Muffins","Pop Tarts™, Double Chocolate (Kellogg's)",,2,57,70,41,,1,13,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Flan cake,,2,57,65,39,,0,14,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Pound cake,,2,57,54,30,,0,14,Moderate,,163-164
+5,"Cakes, Pastry and Muffins","Pancakes, prepared from mix",,2,57,67,41,,1,14,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Oatmeal muffin,,2,57,69,40,,2,15,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Banana cake,,2,57,47,27,,1,15,Moderate,,163-164
+5,"Cakes, Pastry and Muffins",Chocolate butterscotch muffins,,2,57,53,32,,1,16,High,,163-164
+5,"Cakes, Pastry and Muffins",Apple muffin,,2,57,44,28,,1,16,High,,163-164
+5,"Cakes, Pastry and Muffins",Vanilla cake,,2,57,42,30,,0,18,High,,163-164
+5,"Cakes, Pastry and Muffins","Sponge cake, plain",,2,57,46,33,,0,18,High,,163-164
+5,"Cakes, Pastry and Muffins",Chocolate cake,,2,57,38,27,,2,18,High,,163-164
+5,"Cakes, Pastry and Muffins",Blueberry muffin,,2,57,59,59,,1,25,High,,163-164
+6,Grains,Konjac noodles in water,,1.1,30,0,0,,1,1,Low,,165-166
+6,Grains,Cracked wheat (bulgur),,1.1,30,48,5,,1,4,Low,,165-166
+6,Grains,"Tapioca, boiled",,1.1,30,81,25,,0,5,Low,,165-166
+6,Grains,"Rice flour, Non-glutinous",,1.1,30,68,15,,1,6,Low,,165-166
+6,Grains,Xanthan gum,3,0.4,12,0,0,,8,8,Moderate,,165-166
+6,Grains,"Almond meal, flour",1,1.1,30,22,6,,3,8,Moderate,,165-166
+6,Grains,Arrowroot,,1.1,30,65,22,,1,8,Moderate,,165-166
+6,Grains,Guar gum,3,0.4,12,0,0,,10,10,Moderate,,165-166
+6,Grains,Amaranth flour (wheat flour mix),2,1.1,30,66,20,,3,10,Moderate,,165-166
+6,Grains,Semolina,,1.1,30,55,22,,1,11,Moderate,,165-166
+6,Grains,Durum wheat,,1.1,30,52,22,,0,11,Moderate,,165-166
+6,Grains,Buckwheat,,1.1,30,50,20,,3,13,Moderate,,165-166
+6,Grains,"Wheat, whole kernels",,1.1,30,42,20,,4,15,High,,165-166
+6,Grains,Coconut flour,4,1.1,30,50,7,,12,15,High,,165-166
+6,Grains,Corn Meal,,1.1,30,49,21,,5,16,High,,165-166
+6,Grains,"Rye, whole kernels",,1.1,30,29,23,,4,21,High,,165-166
+7,Cereals,Cornflakes™ (Kellogg's),,1.1,30,92,26,,1,3,Low,,167-168
+7,Cereals,Rice Chex™ (Nabisco),,1.1,30,89,26,,0,3,Low,,167-168
+7,Cereals,Crispix™ (Kellogg's),,1.1,30,87,25,,0,4,Low,,167-168
+7,Cereals,Rice Krispies™ (Kellogg's),,1.1,30,82,26,,0,5,Low,,167-168
+7,Cereals,Corn Chex™ (Nabisco),,1.1,30,83,25,,1,5,Low,,167-168
+7,Cereals,Shredded Wheat™ (Nabisco),,1.1,30,83,20,,4,7,Low,,167-168
+7,Cereals,Special K™ (Kellogg's),,1.1,30,69,21,,1,7,Low,,167-168
+7,Cereals,"Oat bran, raw",,1.1,30,59,15,,2,8,Moderate,,167-168
+7,Cereals,Puffed Wheat (Quaker Oats),,1.1,30,67,20,,1,8,Moderate,,167-168
+7,Cereals,Cheerios™ (General Mills Inc),,1.1,30,74,20,,3,8,Moderate,,167-168
+7,Cereals,Golden Grahams™ (General Mills),,1.1,30,71,25,,1,8,Moderate,,167-168
+7,Cereals,"Cream of Wheat™, Instant (Nabisco)",,8.8,250,74,30,,1,9,Moderate,,167-168
+7,Cereals,Grapenuts™ (Kraft Foods),,1.1,30,75,22,,3,9,Moderate,,167-168
+7,Cereals,Quick Oats (Quaker Oats Co),,1.1,30,65,14,,4,9,Moderate,,167-168
+7,Cereals,Oatmeal,,1.1,30,54,20,,0,10,Moderate,,167-168
+7,Cereals,Bran Flakes™ (Kellogg's),,1.1,30,74,18,,5,10,Moderate,,167-168
+7,Cereals,Raisin Bran™ (Kellogg's),,1.1,30,61,19,,3,10,Moderate,,167-168
+7,Cereals,"Muesli, NS8",,1.1,30,66,24,,2,10,Moderate,,167-168
+7,Cereals,Creamed porridge,,1.1,30,59,23,,1,10,Moderate,,167-168
+7,Cereals,Life™ (Quaker Oats),,1.1,30,66,25,,2,10,Moderate,,167-168
+7,Cereals,Froot Loops™ (Kellogg's),,1.1,30,69,26,,3,11,Moderate,,167-168
+7,Cereals,Bran Chex™ Nabisco,,1.1,30,58,19,,4,12,Moderate,,167-168
+7,Cereals,"Hot cereal, apple & cinnamon (Con Agra)",,1.1,30,37,22,,1,15,High,,167-168
+7,Cereals,All-Bran™ (Kellogg's),,1.1,30,38,23,,9,23,High,,167-168
+8,Pasta,"Rice pasta, brown",,6,170,92,36,,2,5,Low,,169
+8,Pasta,"Tortellini, cheese",,6,170,50,20,,2,12,Moderate,,169
+8,Pasta,"Rice noodles, (Thailand)",*,6,170,61,37,,2,16,High,,169
+8,Pasta,Rice vermicelli,,6,170,58,37,,1,17,High,,169
+8,Pasta,Udon noodles,,6,170,62,45,,1,18,High,,169
+8,Pasta,Macaroni and Cheese,,6,170,64,48,,1,18,High,,169
+8,Pasta,Gluten-free pasta,,6,170,54,40,,1,20,High,,169
+8,Pasta,"Ravioli, meat filled",,6,170,39,36,,1,23,High,,169
+8,Pasta,Mung bean noodles,,6,170,39,43,,1,27,High,,169
+8,Pasta,Spaghetti,,6,170,44,45,,3,28,High,,169
+8,Pasta,"Macaroni, plain",,6,170,45,46,,3,28,High,,169
+8,Pasta,Fettuccini,,6,170,32,43,,2,31,High,,169
+9,Rice and Potatoes,Jasmine Rice,,5.3,150,109,42,,0,0,Low,,170-171
+9,Rice and Potatoes,"Potato, Desiree",,5.3,150,101,17,,2,2,Low,,170-171
+9,Rice and Potatoes,"Glutinous short grain rice, white",,5.3,150,98,32,,2,3,Low,,170-171
+9,Rice and Potatoes,"Potato, Pontiac",,5.3,150,88,18,,2,4,Low,,170-171
+9,Rice and Potatoes,"Potato, Sebago",,5.3,150,87,17,,2,4,Low,,170-171
+9,Rice and Potatoes,"Pelde rice, white",,5.3,150,93,43,,2,5,Low,,170-171
+9,Rice and Potatoes,"Instant rice, white",,5.3,150,87,42,,1,6,Low,,170-171
+9,Rice and Potatoes,"Potato, Russet",,5.3,150,85,30,,2,7,Low,,170-171
+9,Rice and Potatoes,Waxy rice (0-2% amylose),,5.3,150,88,43,,2,7,Low,,170-171
+9,Rice and Potatoes,Calrose brown rice,,5.3,150,87,38,,3,8,Moderate,,170-171
+9,Rice and Potatoes,"Calrose rice, white, medium grain",,5.3,150,83,43,,1,9,Moderate,,170-171
+9,Rice and Potatoes,"Potato, Prince Edward Island",,5.3,150,63,18,,2,9,Moderate,,170-171
+9,Rice and Potatoes,"French fries, frozen",,5.3,150,75,29,,4,11,Moderate,,170-171
+9,Rice and Potatoes,Pelde brown rice,,5.3,150,76,38,,3,12,Moderate,,170-171
+9,Rice and Potatoes,Millet,,5.3,150,71,36,,2,12,Moderate,,170-171
+9,Rice and Potatoes,Salted rice ball,,5.3,150,80,52,,2,12,Moderate,,170-171
+9,Rice and Potatoes,"Potato, Ontario",,5.3,150,58,27,,2,13,Moderate,,170-171
+9,Rice and Potatoes,Roasted rice ball,,5.3,150,77,54,,2,14,Moderate,,170-171
+9,Rice and Potatoes,"Doongara brown rice, high amylose",,5.3,150,66,37,,3,15,High,,170-171
+9,Rice and Potatoes,"Basmati rice, high amylose, white",,5.3,150,58,38,,1,17,High,,170-171
+9,Rice and Potatoes,"Arborio, risotto rice",,5.3,150,69,53,,1,18,High,,170-171
+9,Rice and Potatoes,Yam,,5.3,150,66,34,,6,18,Moderate,,170-171
+9,Rice and Potatoes,Brown rice,,5.3,150,50,33,,3,19,High,,170-171
+9,Rice and Potatoes,Long grain (high amylose) rice,,5.3,150,55,40,,1,19,High,,170-171
+9,Rice and Potatoes,"Converted, white rice, Uncle Ben's®",,5.3,150,45,36,,0,20,High,,170-171
+9,Rice and Potatoes,Sweet potato,,5.3,150,48,34,,4,21,High,,170-171
+9,Rice and Potatoes,Potato dumplings (with white flour),,5.3,150,52,45,,2,24,High,,170-171
+9,Rice and Potatoes,Bangladeshi rice variety (28% amylose),,5.3,150,37,39,,1,26,High,,170-171
+9,Rice and Potatoes,Taro,,5.3,150,55,45,,8,28,High,,170-171
+10,Vegetables,"Chili, green",,0.3,7,50,1,,0,1,Low,,172-175
+10,Vegetables,Bok choy,,2.8,80,50,0,,1,1,Low,,172-175
+10,Vegetables,"Pickles, dill",,1.0,28,50,1,,0,1,Low,,172-175
+10,Vegetables,Olives,,1.0,28,50,0,,1,1,Low,,172-175
+10,Vegetables,Lettuce,,2.8,80,50,1,,1,2,Low,,172-175
+10,Vegetables,Mixed greens,,2.8,80,50,1,,1,2,Low,,172-175
+10,Vegetables,Alfalfa sprouts,,2.8,80,50,0,,1,2,Low,,172-175
+10,Vegetables,Celery,,2.8,80,50,1,,1,2,Low,,172-175
+10,Vegetables,Arugula,,2.8,80,50,0,,2,2,Low,,172-175
+10,Vegetables,Pumpkin,,2.8,80,75,4,,1,2,Low,yes,172-175
+10,Vegetables,Cucumber,,2.8,80,50,3,,1,2,Low,,172-175
+10,Vegetables,Bamboo shoots,,2.8,80,50,2,,1,2,Low,,172-175
+10,Vegetables,Summer squash,,2.8,80,50,3,,1,2,Low,,172-175
+10,Vegetables,Radishes,,2.8,80,50,2,,1,2,Low,,172-175
+10,Vegetables,Zucchini,,2.8,80,50,3,,1,2,Low,,172-175
+10,Vegetables,"Garlic, 3 cloves",,0.3,9,50,3,,0,2,Low,,172-175
+10,Vegetables,"Pepper, red, green",,2.8,80,50,3,,2,3,Low,,172-175
+10,Vegetables,Asparagus,,2.8,80,50,2,,2,3,Low,,172-175
+10,Vegetables,Mushrooms,,2.8,80,50,3,,1,3,Low,,172-175
+10,Vegetables,Rutabaga,,2.8,80,72,5,,1,3,Low,yes,172-175
+10,Vegetables,Chard,,2.8,80,50,2,,2,3,Low,,172-175
+10,Vegetables,Spinach,,2.8,80,50,2,,2,3,Low,,172-175
+10,Vegetables,Hearts of palm,,2.8,80,50,2,,2,3,Low,,172-175
+10,Vegetables,Tomatoes,1,2.8,80,50,4,,1,3,Low,,172-175
+10,Vegetables,"Cabbage, green, red",,2.8,80,50,2,,2,3,Low,,172-175
+10,Vegetables,Endive,,2.8,80,50,1,,3,3,Low,,172-175
+10,Vegetables,Rhubarb,,2.8,80,50,3,,2,3,Low,,172-175
+10,Vegetables,Cauliflower,,2.8,80,50,3,,2,3,Low,,172-175
+10,Vegetables,Daikon,,2.8,80,50,3,,2,3,Low,,172-175
+10,Vegetables,Parsnips,,2.8,80,97,12,,3,3,Low,yes,172-175
+10,Vegetables,Broccoli rabe,,2.8,80,50,2,,2,3,Low,,172-175
+10,Vegetables,Sauerkraut,,2.8,80,50,2,,2,3,Low,,172-175
+10,Vegetables,Broccoli,,2.8,80,50,2,,3,4,Low,,172-175
+10,Vegetables,Eggplant,,2.8,80,50,2,,3,4,Low,,172-175
+10,Vegetables,Okra,,2.8,80,50,4,,2,4,Low,,172-175
+10,Vegetables,Turnips,,2.8,80,50,5,,2,4,Low,,172-175
+10,Vegetables,Artichoke,,2.8,80,50,6,,1,4,Low,,172-175
+10,Vegetables,"Pickles, sweet",,1.0,28,50,7,,1,5,Low,,172-175
+10,Vegetables,Onion,1,2.8,80,35,6,,1,5,Low,,172-175
+10,Vegetables,Celery root,,2.8,80,50,7,,1,5,Low,,172-175
+10,Vegetables,"Beans, green",,2.8,80,50,4,,3,5,Low,,172-175
+10,Vegetables,Brussels sprouts,,2.8,80,50,5,,2,5,Low,,172-175
+10,Vegetables,"Beans, wax",,2.8,80,50,4,,3,5,Low,,172-175
+10,Vegetables,Fennel,,2.8,80,50,4,,3,5,Low,,172-175
+10,Vegetables,"Carrots, cooked",,2.8,80,49,5,,2,5,Low,yes,172-175
+10,Vegetables,Acorn squash,,2.8,80,50,7,,1,5,Low,,172-175
+10,Vegetables,Beets,,2.8,80,64,7,,2,5,Low,yes,172-175
+10,Vegetables,Tomato Sauce,1,2.8,80,38,6,,1,5,Low,,172-175
+10,Vegetables,Collard greens,,2.8,80,50,5,,3,6,Low,,172-175
+10,Vegetables,Snow peas,,2.8,80,50,6,,3,6,Low,,172-175
+10,Vegetables,Kale,,2.8,80,50,9,,2,6,Low,,172-175
+10,Vegetables,Winter squash,,2.8,80,50,8,,2,6,Low,,172-175
+10,Vegetables,Avocado,,2.8,80,50,1,,5,6,Low,,172-175
+10,Vegetables,"Carrots, raw",,2.8,80,16,5,,2,7,Low,yes,172-175
+10,Vegetables,Butternut squash,,2.8,80,50,11,,1,7,Low,,172-175
+10,Vegetables,Edamame,1,2.8,80,20,5,,4,8,Moderate,,172-175
+10,Vegetables,Peas,,2.8,80,54,7,,4,8,Moderate,yes,172-175
+10,Vegetables,Sweet corn,,2.8,80,60,18,,1,9,Moderate,yes,172-175
+10,Vegetables,Yam,,2.8,80,66,19,,3,9,Moderate,yes,172-175
+10,Vegetables,Plantain,,2.8,80,40,23,,2,16,High,yes,172-175
+11,Fruits,"Watermelon, fresh",,4.2,120,72,6,,0,2,Low,,176-178
+11,Fruits,"Lemon, juice",1,2.1,60,50,4,,0,2,Low,,176-178
+11,Fruits,"Lime, juice",1,2.1,60,50,5,,0,3,Low,,176-178
+11,Fruits,"Cantaloupe, fresh",,4.2,120,65,8,,1,4,Low,,176-178
+11,Fruits,"Pineapple, fresh",,4.2,120,66,10,,2,5,Low,,176-178
+11,Fruits,"Cranberry, fresh",,2.1,60,56,4,,3,5,Low,,176-178
+11,Fruits,"Peach, fresh",,4.2,120,56,8,,2,5,Low,,176-178
+11,Fruits,"Lychee, fresh",,4.2,120,79,20,,1,5,Low,,176-178
+11,Fruits,"Strawberries, fresh",,4.2,120,40,7,,2,6,Low,,176-178
+11,Fruits,"Apricots, fresh",,4.2,120,57,9,,2,6,Low,,176-178
+11,Fruits,"Pear, canned",,4.2,120,44,11,,2,8,Moderate,,176-178
+11,Fruits,"Papaya, fresh",,4.2,120,60,15,,2,8,Moderate,,176-178
+11,Fruits,"Fruit cocktail, canned",,4.2,120,55,16,,1,8,Moderate,,176-178
+11,Fruits,"Oranges, fresh",,4.2,120,48,11,,3,9,Moderate,,176-178
+11,Fruits,"Kiwi, fresh",,4.2,120,58,12,,4,9,Moderate,,176-178
+11,Fruits,"Apricots, canned",,4.2,120,64,19,,2,9,Moderate,,176-178
+11,Fruits,"Blackberries, fresh",1,4.2,120,40,5,,6,10,Moderate,,176-178
+11,Fruits,Strawberry jam,,1.1,30,51,20,,0,10,Moderate,,176-178
+11,Fruits,"Peach, canned",,4.2,120,52,18,,2,10,Moderate,,176-178
+11,Fruits,"Grapefruit, fresh",,4.2,120,25,11,,2,10,Moderate,,176-178
+11,Fruits,"Blueberries, fresh",1,4.2,120,40,12,,3,11,Moderate,,176-178
+11,Fruits,"Raspberries, fresh",1,4.2,120,40,6,,8,11,Moderate,,176-178
+11,Fruits,Orange marmalade,,1.1,30,48,20,,0,11,Moderate,,176-178
+11,Fruits,Grapes,,4.2,120,43,17,,1,11,Moderate,,176-178
+11,Fruits,"Coconut, shredded, unsweetened",1,2.1,60,50,7,,8,11,Moderate,,176-178
+11,Fruits,"Cherries, fresh",,4.2,120,22,12,,2,12,Moderate,,176-178
+11,Fruits,Mango,,4.2,120,51,20,,2,12,Moderate,,176-178
+11,Fruits,"Plum, fresh",,4.2,120,24,14,,2,12,Moderate,,176-178
+11,Fruits,"Pear, fresh",,4.2,120,33,13,,4,12,Moderate,,176-178
+11,Fruits,Apple,,4.2,120,40,16,,3,12,Moderate,,176-178
+11,Fruits,"Banana, ripe",,4.2,120,51,25,,3,15,High,,176-178
+11,Fruits,Figs,,2.1,60,61,26,,6,16,High,,176-178
+11,Fruits,Plantain,,2.8,80,40,23,,2,16,High,,176-178
+11,Fruits,"Banana, under ripe",,4.2,120,30,21,,3,18,High,,176-178
+11,Fruits,Raisins,,2.1,60,64,44,,2,18,High,,176-178
+11,Fruits,"Apricots, dried",,2.1,60,30,27,,4,23,High,,176-178
+11,Fruits,"Dates, dried",1,2.1,60,42,40,,4,27,High,,176-178
+11,Fruits,"Prunes, dried",,2.1,60,29,33,,4,28,High,,176-178
+12,Dairy and Soy Products,Heavy cream,3,8.0,227,50,3,0,0,2,Low,,179-180
+12,Dairy and Soy Products,Light cream,3,8.0,227,50,4,0,0,2,Low,,179-180
+12,Dairy and Soy Products,"Soy milk, unsweetened",4,8.0,227,20,2,0,1,2,Low,,179-180
+12,Dairy and Soy Products,Almond drink,5,8.0,227,22,2,0,1,3,Low,,179-180
+12,Dairy and Soy Products,"Milk, lactose free",,8.0,227,61,7,0,0,3,,,179-180
+12,Dairy and Soy Products,"Yogurt, plain",,8.0,227,36,6,0,0,4,Low,,179-180
+12,Dairy and Soy Products,Ice cream,1,2.3,65,61,14,0,0,5,Low,,179-180
+12,Dairy and Soy Products,Lactose-free ice cream (Breyers),1,2.3,65,61,18,0,0,7,Low,,179-180
+12,Dairy and Soy Products,"Milk, whole",1,8.0,227,27,11,0,0,8,Moderate,,179-180
+12,Dairy and Soy Products,"Milk, skim",1,8.0,227,32,12,0,0,8,Moderate,,179-180
+12,Dairy and Soy Products,"Milk, condensed, sweetened",1,8.0,227,61,25,0,0,10,Moderate,,179-180
+12,Dairy and Soy Products,Carb Smart ice cream (Breyers),2,2.3,65,61,4,5,4,11,Moderate,,179-180
+12,Dairy and Soy Products,"Yogurt, low-fat, fruit, aspartame sweetened",,8.0,227,14,15,0,0,13,Moderate,,179-180
+12,Dairy and Soy Products,"Milk, chocolate",1,8.0,227,42,28,0,2,18,High,,179-180
+12,Dairy and Soy Products,"Yogurt, low-fat, fruit, sugar sweetened",,8.0,227,33,35,0,0,24,High,,179-180
+13,Non-Dairy Beverages,Diet soda and other zero calorie diet drinks,,8.8,250,NA,0,,0,0,Low,,181-182
+13,Non-Dairy Beverages,"Hard alcohol - Rum, whiskey, bourbon, vodka, gin, brandy, etc.",,1.5,44,NA,0,,0,0,Low,,181-182
+13,Non-Dairy Beverages,"Coconut milk, unsweetened",*,8.8,250,50,1,,0,0,Low,,181-182
+13,Non-Dairy Beverages,"Beer, lite",*,12.0,336,50,3,,0,2,Low,,181-182
+13,Non-Dairy Beverages,"Wine, dry white",*,6.6,187,50,3,,0,2,Low,,181-182
+13,Non-Dairy Beverages,"Wine, dry red",*,6.6,187,50,4,,0,2,Low,,181-182
+13,Non-Dairy Beverages,Lucozade® (glucose drink),,8.8,250,95,42,,0,2,Low,,181-182
+13,Non-Dairy Beverages,Gatorade®,,8.8,250,78,15,,0,3,Low,,181-182
+13,Non-Dairy Beverages,"Quik™, chocolate mix dissolved in water",,8.8,250,53,7,,1,4,Low,,181-182
+13,Non-Dairy Beverages,"Beer, non-lite",*,12.0,336,50,12,,0,6,Low,,181-182
+13,Non-Dairy Beverages,"Tomato juice, no added sugar",,8.8,250,38,9,,1,7,Low,,181-182
+13,Non-Dairy Beverages,Coconut water,*,8.8,250,50,6,,6,9,Moderate,,181-182
+13,Non-Dairy Beverages,"Coca Cola®, sweetened",,8.8,250,63,26,,0,10,Moderate,,181-182
+13,Non-Dairy Beverages,"Grapefruit juice, unsweetened",,8.8,250,48,20,,0,11,Moderate,,181-182
+13,Non-Dairy Beverages,Cranberry juice cocktail,,8.8,250,68,36,,0,12,Moderate,,181-182
+13,Non-Dairy Beverages,Hot Chocolate,,8.8,250,51,23,,1,12,Moderate,,181-182
+13,Non-Dairy Beverages,Orange juice,,8.8,250,50,26,,1,14,Moderate,,181-182
+13,Non-Dairy Beverages,Carrot juice,,8.8,250,43,23,,2,15,High,,181-182
+13,Non-Dairy Beverages,"Apple juice, unsweetened",,8.8,250,40,29,,1,18,High,,181-182
+13,Non-Dairy Beverages,"Pineapple juice, unsweetened",,8.8,250,46,34,,1,19,High,,181-182
+14,"Desserts, Snacks, Nuts and Seeds",Rice cracker,,1.1,30,91,25,0,0,2,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Popcorn,,0.7,20,89,11,0,3,4,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Pretzels,,1.1,30,83,20,0,1,4,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Pecans,1,1.1,30,22,1,0,3,4,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Walnuts,1,1.1,30,22,2,0,2,4,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Peanuts,,1.1,30,14,2,0,2,5,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Peanut butter,,1.1,30,37,5,0,2,5,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Hazel nuts,1,1.1,30,14,2,0,3,5,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Rice pudding,,2.6,75,59,11,0,1,5,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Rice pudding,,2.6,75,59,11,0,1,5,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Ice cream,1,2.3,65,61,14,0,0,5,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Almond meal,1,1.1,30,22,2,0,3,5,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Almonds,1,1.1,30,22,3,0,4,6,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Hummus (chickpea salad dip),2,1.1,30,6,5,0,2,6,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Cashews,,1.1,30,22,8,0,1,7,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Lactose-free ice cream (Breyers),1,2.3,65,61,18,0,0,7,Low,,183-185
+14,"Desserts, Snacks, Nuts and Seeds","Life Savers®, candy (Nestlé)",,1.1,30,70,30,0,0,9,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Flax seeds,1,1.1,30,0,0,0,9,9,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Corn chips,,1.8,50,72,25,0,3,10,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Custard,,3.5,100,43,17,0,0,10,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Carb Smart ice cream (Breyers),1,2.3,65,61,4,5,4,11,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds","Pop Tarts™, (Kellogg's)",,1.8,50,70,35,0,1,11,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds","Pizza, cheese",,3.5,100,60,27,0,2,12,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Snickers Bar® (Mars),,2.1,60,68,34,0,1,12,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds","M & M's®, peanut (Mars)",,1.1,30,33,17,0,1,12,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Chia seeds,1,1.1,30,0,1,0,12,13,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Potato chips,,1.8,50,51,24,0,2,13,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Skittles® (Mars),,1.8,50,70,45,0,0,14,Moderate,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Milk chocolate,,1.6,44,43,25,0,1,15,High,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Mars Bar® (Mars),,2.1,60,62,40,0,1,16,High,,183-185
+14,"Desserts, Snacks, Nuts and Seeds",Twix® Cookie Bar (Mars),,2.1,60,44,39,0,1,23,High,,183-185
+15,Sweeteners,Maltose,,0.5,14,105,14,,0,0,Low,,186-187
+15,Sweeteners,NutraSweet,,0.5,14,NA,0,,0,0,Low,,186-187
+15,Sweeteners,Saccharin,,0.5,14,NA,0,,0,0,Low,,186-187
+15,Sweeteners,Splenda,1,0.5,14,100,14,,0,0,Low,,186-187
+15,Sweeteners,Dextrose (powdered glucose),,0.5,14,100,14,,0,0,Low,,186-187
+15,Sweeteners,Brown rice syrup,4,0.5,14,88,11,,0,1,Low,,186-187
+15,Sweeteners,Barley malt syrup,5,0.5,14,99,9,,0,1,Low,,186-187
+15,Sweeteners,Maple syrup,,0.5,14,54,10,,0,5,Low,,186-187
+15,Sweeteners,Sucrose,,0.5,14,59,14,,0,6,Low,,186-187
+15,Sweeteners,Brown sugar,2,0.5,14,59,14,,0,6,Low,,186-187
+15,Sweeteners,Honey,,0.5,14,55,14,,0,6,Low,,186-187
+15,Sweeteners,Lactose,3,0.5,14,48,14,,0,7,Low,,186-187
+15,Sweeteners,Fructose,,0.5,14,20,14,,0,11,Moderate,,186-187
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Steak,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Eggs,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Hamburg,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Pork,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Hotdog,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Ham,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Chicken,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Duck,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Fish,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Seafood,,6,170,NA,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Cold cuts,,4,114,0,0,,0,0,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Swiss Cheese,1,2,57,48,2,,0,1,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Cheddar Cheese,1,2,57,48,1,,0,1,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Mozzarella Cheese,1,2,57,48,1,,0,1,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Cream cheese,1,2,57,48,3,,0,1,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Ricotta Cheese,1,2,57,48,2,,0,1,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",American Cheese,1,2,57,48,4,,0,2,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Cottage Cheese,1,5,114,48,3,,0,2,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Tofu,2,4.5,126,20,1,,1,2,Low,,188-189
+16,"Meat, Cheese, Eggs, Tofu and Seafood",Scallops,3,8,170,50,4,,0,2,Low,,188-189

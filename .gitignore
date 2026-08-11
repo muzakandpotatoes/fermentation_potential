@@ -1,0 +1,10 @@
+# Source book — copyrighted commercial work, deliberately not redistributed.
+# The tables in this repo were transcribed from it; the book itself stays local.
+*.pdf
+
+# macOS
+.DS_Store
+
+# Jekyll build output
+_site/
+.jekyll-cache/

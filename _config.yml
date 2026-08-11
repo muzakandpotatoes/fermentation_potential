@@ -1,0 +1,8 @@
+title: Fermentation Potential (FP) Tables
+description: >-
+  Reference tables transcribed from Robillard (2012), Fast Tract Digestion:
+  Heartburn — Acid Reflux & GERD Diet.
+theme: jekyll-theme-primer
+
+# The .csv is copied through as a static file so it can be downloaded
+# alongside the rendered page. Nothing else needs special handling.
